@@ -1,0 +1,2 @@
+obj\Debug\net9.0\protos/Chat.cs \
+obj\Debug\net9.0\protos/ChatGrpc.cs: protos/chat.proto
